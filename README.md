@@ -9,7 +9,7 @@ This repository contains the Python programs and mini-project completed as part 
 
 ## Repository Structure
 
-
+```text
 Python_Assignment/
 │
 ├── FUNDAMENTALS/
@@ -30,7 +30,7 @@ Python_Assignment/
 │   └── search_student.png
 │
 └── README.md
-
+```
 
 
 
