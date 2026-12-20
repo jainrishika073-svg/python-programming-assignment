@@ -9,14 +9,14 @@ This repository contains the Python programs and mini-project completed as part 
 
 ## Repository Structure
 
-```text
+
 Python_Assignment/
 │
 ├── FUNDAMENTALS/
 │   ├── data_types.py
 │   ├── loops.py
 │   ├── strings_lists_dictionaries.py
-│   ├── hello.py
+│   ├── conditional_statement.py
 │   ├── functions.py
 │   └── file_handling.py
 │
@@ -30,7 +30,7 @@ Python_Assignment/
 │   └── search_student.png
 │
 └── README.md
-```
+
 
 
 
